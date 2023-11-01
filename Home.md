@@ -1,4 +1,4 @@
-Welcome to the ror-developer-docs wiki!
+Welcome to the [Research Organization Registry (ROR)](https://ror.org/) developer wiki. This wiki contains information for developers working on projects in https://github.com/ror-community . User documentation is located at https://ror.readme.io . If you're interested in contributing to ROR projects but aren't sure where to start, contact support@ror.org . 
 
 ## ROR services overview
 
@@ -28,15 +28,6 @@ Static site with informational content about ROR. Deployed to AWS S3/Cloudfront 
 - URL (staging): https://staging.ror.org
 - URL (dev): https://dev.ror.org
 
-### Reconciler
-OpenRefine extension that allows matching organization names to ROR IDs using the ROR REST API. Docker container deployed to AWS Fargate via ???
-- Language: Ruby
-- User docs: https://ror.readme.io/docs/openrefine-reconciler
-- Github repo: [ror-reconciler](https://github.com/ror-community/ror-reconciler)
-- URL (production): https://reconcile.ror.org/reconcile
-- URL (staging): https://reconcile.staging.ror.org/reconcile
-- URL (dev): https://reconcile.dev.ror.org/reconcile
-
 ### Leo form
 UI app for generating new or updated ROR record files for download to a local machine. In practice, this is not used by humans, but by a script that takes a CSV as input and uses Selenium to complete the form to create a record each row. Deployed to AWS S3/Cloudfront via Github Actions.
 - Language: Javascript (VueJS + [JSONForms](https://jsonforms.io/docs/integrations/vue/))
@@ -52,6 +43,22 @@ Middleware app used for handling requests to protected ROR API routes from other
 - URL (production): https://generateid.ror.org
 - URL (staging): https://generateid.staging.ror.org
 - URL (dev): https://generateid.dev.ror.org
+
+### Reconciler
+OpenRefine extension that allows matching organization names to ROR IDs using the ROR REST API. Docker container deployed to AWS Fargate via ??? This receives very little use and hasn't been updated since its initial launch.
+- Language: Ruby
+- User docs: https://ror.readme.io/docs/openrefine-reconciler
+- Github repo: [ror-reconciler](https://github.com/ror-community/ror-reconciler)
+- URL (production): https://reconcile.ror.org/reconcile
+- URL (staging): https://reconcile.staging.ror.org/reconcile
+- URL (dev): https://reconcile.dev.ror.org/reconcile
+
+## Record curation
+Data in ROR records is managed through a process that uses a variety of tools and technologies rather than a single app. Records are created/updated as individual JSON files and various scripts are run via Github Actions to validate the files, upload them to AWS S3, index them into AWS Elasticsearch and generate a new data dump file. 
+- User docs: https://github.com/ror-community/ror-records#ror-data-release-creation--deployment-steps
+- Language: (mostly) Python
+- Github repositories: [ror-updates](https://github.com/ror-community/ror-updates), [ror-records](https://github.com/ror-community/ror-records), [ror-data](https://github.com/ror-community/ror-data), [validation-suite](https://github.com/ror-community/validation-suite) and [curation_ops](https://github.com/ror-community/curation_ops). There are also dev repos for testing the deployment process: [ror-data-test](https://github.com/ror-community/ror-data-test) and [dev-ror-records](https://github.com/ror-community/dev-ror-records)
+
 
 
 
