@@ -38,22 +38,20 @@ OpenRefine extension that allows matching organization names to ROR IDs using th
 - URL (dev): https://reconcile.dev.ror.org/reconcile
 
 ### Leo form
-OpenRefine extension that allows matching organization names to ROR IDs using the ROR REST API. Docker container deployed to AWS Fargate via ???
-- Language: Ruby
-- User docs: https://ror.readme.io/docs/openrefine-reconciler
-- Github repo: [ror-reconciler](https://github.com/ror-community/ror-reconciler)
-- URL (production): https://reconcile.ror.org/reconcile
-- URL (staging): https://reconcile.staging.ror.org/reconcile
-- URL (dev): https://reconcile.dev.ror.org/reconcile
+UI app for generating new or updated ROR record files for download to a local machine. In practice, this is not used by humans, but by a script that takes a CSV as input and uses Selenium to complete the form to create a record each row. Deployed to AWS S3/Cloudfront via Github Actions.
+- Language: Javascript (VueJS + [JSONForms](https://jsonforms.io/docs/integrations/vue/))
+- Github repo: [leo-form](https://github.com/ror-community/leo-form)
+- URL (production): https://leo.ror.org
+- URL (staging): https://leo.staging.ror.org
+- URL (dev): https://leo.dev.ror.org
 
 ### Generate ID
-Middleware app that a
-- Language: Ruby
-- User docs: https://ror.readme.io/docs/openrefine-reconciler
-- Github repo: [ror-reconciler](https://github.com/ror-community/ror-reconciler)
-- URL (production): https://reconcile.ror.org/reconcile
-- URL (staging): https://reconcile.staging.ror.org/reconcile
-- URL (dev): https://reconcile.dev.ror.org/reconcile
+Middleware app used for handling requests to protected ROR API routes from other apps/code (such as leo-form and scripts used in Github actions). Used to centralize handling of protected requests while obscuring requests paths and credentials. Docker container deployed to AWS Fargate via Gitub Actions.
+- Language: Python (FastAPI)
+- Github repo: [generate-id](https://github.com/ror-community/generate-id)
+- URL (production): https://generateid.ror.org
+- URL (staging): https://generateid.staging.ror.org
+- URL (dev): https://generateid.dev.ror.org
 
 
 
