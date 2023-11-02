@@ -9,6 +9,7 @@ ROR infrastructure is hosted in AWS. Services that ROR uses include:
 - [Route53](https://aws.amazon.com/route53/) for DNS and some domain registration
 
 ## Infrastructure architecture
+![ROR architecture diagram](https://github.com/ror-community/ror-developer-docs/blob/main/2023-11-01-ror-architecture.drawio.png)
 
 [Draw IO file](https://drive.google.com/file/d/17JxVoT4XkeYqgqjW8yyKkNBYq_e5UVdp/view?usp=sharing) 
 
