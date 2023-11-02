@@ -19,5 +19,5 @@
 - All apps must be configured to run in multiple environments (dev, staging, prod). Use environment variables to inject appropriate URLs, API endpoints, etc.
 - Do not store sensitive info in code. For projects that use .env files, commit an example .env file, then .gitignore it to prevent exposing sensitive info.
 - Include Github Actions files to deploy to dev, staging and production from dev, staging and main branches. Dev and staging should deploy on merge; main should deploy when a release is published.
-- Any new infrastructure should be provisioned using Terraform in [new-deployment](https://github.com/ror-community/new-deployment). See https://github.com/ror-community/ror-developer-docs/wiki/ROR-infrastructure for more info on infrastructure.
+- Any new infrastructure should be provisioned using Terraform in [new-deployment](https://github.com/ror-community/new-deployment). See [ROR infrastructure](https://github.com/ror-community/ror-developer-docs/wiki/ROR-infrastructure) for more info on infrastructure.
 
