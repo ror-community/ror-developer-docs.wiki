@@ -8,6 +8,12 @@ ROR infrastructure is hosted in AWS. Services that ROR uses include:
 - [S3](https://aws.amazon.com/s3) for hosting JS apps (ror-app, leo-forms) and static site (ror-site) and for storing ROR record JSON files as  part of the data deployment process
 - [Route53](https://aws.amazon.com/route53/) for DNS and some domain registration
 
+## Infrastructure architecture
+
+[Draw IO file](https://drive.google.com/file/d/17JxVoT4XkeYqgqjW8yyKkNBYq_e5UVdp/view?usp=sharing) 
+
+![](https://drive.google.com/file/d/17JxVoT4XkeYqgqjW8yyKkNBYq_e5UVdp/view)
+
 ## Infrastructure provisioning & management
 - Infrastructure is provisioned and managed using [Terraform](https://www.terraform.io)
 - Terraform code is located in [new-deployment (https://github.com/ror-community/new-deployment). Most code uses the [Terraform AWS provider](https://registry.terraform.io/providers/hashicorp/aws/latest/docs) to interact with the AWS CLI. 
