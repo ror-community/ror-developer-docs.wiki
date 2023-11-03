@@ -5,6 +5,7 @@
 - Staff from DataCite/CDL/Crossref should work directly on repositories in https://github.com/ror-community . For write access, contact tech lead. External developers should fork repositories into their own Github accounts.
 - Make changes on a local feature branch. **Always branch from dev.**
 - Test all changes locally (local dev setup instructions are provided in each project's readme)
+- For long, complicate projects use feature flagging. We use [LaunchDarkly](https://launchdarkly.com) to manage feature flag status and coordinate front and back end flags. 
 
 ### Pull requests & review
 - Push changes to remote feature branch and open pull requests against dev. **Do not push directly to main/master, staging or dev!**
