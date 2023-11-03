@@ -10,7 +10,8 @@ Most tools require individual accounts for each user. Contact tech lead to get a
 | 1Password | Secure password storage and sharing | Individual|
 | Readme.io | Documentation publishing | Individual | 
 | Datadog | Log/metric aggregation | Individual; Note: we use the EU instance, datadog.eu |
-| Pingdom | Uptime monitoring |  |
+| Pingdom | Uptime monitoring | Shared - ROR check is in DataCite Pingdom account |
+| Statuspage | Uptime/incident publishing | Individual; tied to DataCite Atlassian account, login with datacite.org Google account |
 | LanchDarkly | Feature flag management | Individual |
 | Zenodo | Data dump publication | Shared |
 
