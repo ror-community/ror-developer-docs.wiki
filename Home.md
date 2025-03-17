@@ -28,14 +28,6 @@ Static site with informational content about ROR. Deployed to AWS S3/Cloudfront 
 - URL (staging): https://staging.ror.org
 - URL (dev): https://dev.ror.org
 
-### Leo form
-UI app for generating new or updated ROR record files for download to a local machine. In practice, this is not used by humans, but by a script that takes a CSV as input and uses Selenium to complete the form to create a record each row. Deployed to AWS S3/Cloudfront via Github Actions.
-- Language: Javascript (VueJS + [JSONForms](https://jsonforms.io/docs/integrations/vue/))
-- Github repo: [leo-form](https://github.com/ror-community/leo-form)
-- URL (production): https://leo.ror.org
-- URL (staging): https://leo.staging.ror.org
-- URL (dev): https://leo.dev.ror.org
-
 ### Generate ID
 Middleware app used for handling requests to protected ROR API routes from other apps/code (such as leo-form and scripts used in Github actions). Used to centralize handling of protected requests while obscuring requests paths and credentials. Docker container deployed to AWS Fargate via Gitub Actions.
 - Language: Python (FastAPI)
@@ -45,7 +37,7 @@ Middleware app used for handling requests to protected ROR API routes from other
 - URL (dev): https://generateid.dev.ror.org
 
 ### Reconciler
-OpenRefine extension that allows matching organization names to ROR IDs using the ROR REST API. Docker container deployed to AWS Fargate via ??? This receives very little use and hasn't been updated since its initial launch.
+OpenRefine extension that allows matching organization names to ROR IDs using the ROR REST API. Docker container deployed to AWS Fargate via Github Actions.
 - Language: Ruby
 - User docs: https://ror.readme.io/docs/openrefine-reconciler
 - Github repo: [ror-reconciler](https://github.com/ror-community/ror-reconciler)
