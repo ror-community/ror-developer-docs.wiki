@@ -3,7 +3,7 @@ Welcome to the [Research Organization Registry (ROR)](https://ror.org/) develope
 ## ROR services overview
 
 ### API
-RESTful API that allows searching/retrieving ROR records. Also contains private routes for indexing data into Elasticsearch and generating new IDs. Docker container deployed to AWS Fargate via Gitub Actions.
+RESTful API that allows searching/retrieving ROR records. Also contains private routes for indexing data into Elasticsearch, generating new IDs and generating new/updated record files. Docker container deployed to AWS Fargate via Gitub Actions.
 - Language: Python (Django)
 - User docs: https://ror.readme.io/docs/rest-api
 - Github repo: [ror-api](https://github.com/ror-community/ror-api)
@@ -29,7 +29,7 @@ Static site with informational content about ROR. Deployed to AWS S3/Cloudfront 
 - URL (dev): https://dev.ror.org
 
 ### Generate ID
-Middleware app used for handling requests to protected ROR API routes from other apps/code (such as leo-form and scripts used in Github actions). Used to centralize handling of protected requests while obscuring requests paths and credentials. Docker container deployed to AWS Fargate via Gitub Actions.
+Middleware app used for handling requests to protected ROR API routes from other apps/code (such as indexing script used in Github actions). Used to centralize handling of protected requests while obscuring requests paths and credentials. Docker container deployed to AWS Fargate via Gitub Actions.
 - Language: Python (FastAPI)
 - Github repo: [generate-id](https://github.com/ror-community/generate-id)
 - URL (production): https://generateid.ror.org
@@ -46,7 +46,7 @@ OpenRefine extension that allows matching organization names to ROR IDs using th
 - URL (dev): https://reconcile.dev.ror.org/reconcile
 
 ### Record curation
-Data in ROR records is managed through a process that uses a variety of tools and technologies rather than a single app. Records are created/updated as individual JSON files and various scripts are run via Github Actions to validate the files, upload them to AWS S3, index them into AWS Elasticsearch and generate a new data dump file. For technical details see ROR record curation process.
+Data in ROR records is managed through a process that uses a variety of tools and technologies rather than a single app. Records are created/updated as individual JSON files using the ROR API and various scripts are run via Github Actions to validate the files, upload them to AWS S3, index them into AWS Elasticsearch and generate a new data dump file. For technical details see ROR record curation process.
 - User docs: https://github.com/ror-community/ror-records/wiki/ROR-data-release-deployment
 - Language: (mostly) Python
 - Github repositories: [ror-updates](https://github.com/ror-community/ror-updates), [ror-records](https://github.com/ror-community/ror-records), [ror-data](https://github.com/ror-community/ror-data), [validation-suite](https://github.com/ror-community/validation-suite) and [curation_ops](https://github.com/ror-community/curation_ops). There are also dev repos for testing the deployment process: [ror-data-test](https://github.com/ror-community/ror-data-test) and [dev-ror-records](https://github.com/ror-community/dev-ror-records)
