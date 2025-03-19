@@ -32,9 +32,16 @@ No app logs from ECS containers (not really an issue itself, but makes it hard t
 
 
 ## Reverting/overwriting Elastic search index
-In case of issues with the data release process, it's possible to delete and recreated the Elasticsearch index from a data dump.
 
-1. SSH to running ECS container - see Bastion host entry in 1Password
-2. Run the setup up command and pass the filename of the data dump and schema version you want to index (no file extension). File must exist in [ror-data](https://github.com/ror-community/ror-data).
+In case of serious issues with the data release process, it's possible to revert the Elasticsearch index to a previous data dump.
+
+ES index can be reverted to any previously published data dump by manually triggering [PROD index full data dump](https://github.com/ror-community/ror-records/actions/workflows/prod_index_dump.yml) or [STAGING index full data dump](https://github.com/ror-community/ror-records/actions/workflows/staging_index_dump.yml) actions from the Github UI. 
+
+If it's not possible to use the Github actions above, the index can be replaced by running commands inside running ECS containers.
+
+1. SSH to running ECS container for relevant environment (dev, staging or prod) - see Bastion host entry in 1Password
+2. Run the setup up command and pass the filename of the data dump and schema version you want to index (no file extension). File must exist in [ror-data](https://github.com/ror-community/ror-data). To index multiple schema versions, you must run the setup command multiple times with different schema versions specified.
 
         python manage.py setup v1.0-2022-03-17-ror-data -s 2
+        python manage.py setup v1.0-2022-03-17-ror-data -s 1
+
