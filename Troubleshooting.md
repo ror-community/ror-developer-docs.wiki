@@ -14,4 +14,4 @@ In case of issues with the data release process, it's possible to delete and rec
 1. SSH to running ECS container - see Bastion host entry in 1Password
 2. Run the setup up command and pass the filename of the data dump you want to index (no file extension). File must exist in [ror-data](https://github.com/ror-community/ror-data).
 
-        python manage.py setup v1.0-2022-03-17-ror-data
+        python manage.py setup v1.0-2022-03-17-ror-data -s 2
