@@ -18,6 +18,7 @@
 - All changes are tested on dev by tech lead before deploying to other environment
 - For large change sets, ask ROR team for help testing (message ror-core in Slack)
 - For major projects that have a large impact on users (new schema versions, new services, etc), a community beta test period should be conducted. These are usually conducted in dev environments because staging is actively used as part of the data deployment process. Coordinate beta test with ROR team.
+- [Loadster](https://loadster.app/) account exists for load testing if needed. Creds in 1Password.
 
 ### Deployment 
 Deployment is generally done by the tech lead. 
