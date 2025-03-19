@@ -25,7 +25,7 @@ ROR infrastructure is hosted in AWS. Services that ROR uses include:
 - Always push changes to a branch and open a pull request against master. Pushing directly to main will trigger a Terraform apply.
 - All infrastructure should have dev, staging, and production instances.
 - DO NOT INCLUDE sensitive info such as credentials in any Terraform files! Secrets and other environment variables are stored in Terraform Cloud variables. For containerized app, these are added to .env files on deployment.
-- Each developer needs their own account to access Terrform Cloud. Contact Liz to get an account.
+- Each developer needs their own account to access Terraform Cloud. Contact tech lead to get an account.
 
 
 
