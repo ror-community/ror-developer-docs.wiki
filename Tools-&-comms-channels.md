@@ -5,15 +5,16 @@ Most tools require individual accounts for each user. Contact tech lead to get a
 |------|---------|------------------------------|
 | AWS | Infrastructure | Individual |
 | Github | Version control, CI/CD (Actions) | Both - ror-bot for automated tasks; Note: ROR org is a sub-org of DataCite |
-| Terraform cloud | Infrastructure provisioning/management |  Individual |
-| Docker | Container publishing | Both - ror-bot for automated tasks |
+| Terraform cloud | Infrastructure provisioning/management |  Individual; Note: ROR org is a sub-org of DataCite  |
+| Docker | Container publishing | Both - ror-bot@ror.org for automated tasks |
 | 1Password | Secure password storage and sharing | Individual|
 | Readme.io | Documentation publishing | Individual | 
-| Datadog | Log/metric aggregation | Individual; Note: we use the EU instance, datadog.eu |
+| Datadog | Log/metric aggregation | Both - ror-bot@ror.org is backup account; Note: we use the EU instance, datadog.eu |
 | Pingdom | Uptime monitoring | Shared - ROR check is in DataCite Pingdom account |
 | Statuspage | Uptime/incident publishing | Individual; tied to DataCite Atlassian account, login with datacite.org Google account |
 | LanchDarkly | Feature flag management | Individual |
 | Zenodo | Data dump publication | Shared |
+| Loadster | Load testing API | Shared |
 
 ## ROR communication channels
 | Tool | Purpose | Individual or shared account? |
