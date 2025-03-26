@@ -28,6 +28,17 @@ Issue | Common causes | Action(s)
 Ror-site won’t deploy | Dependency issues | Review Actions log; check dependencies pulled in during actions run .Trigger deployment again if needed
 No app logs from ECS containers (not really an issue itself, but makes it hard to troubleshoot) | Nginx logs are not being forwarded (bug in Phusion Passenger https://github.com/phusion/passenger-docker/issues/224 | SSH to container (see below) and restart nginx-log-forwarder
 
+## Blocking problem users
+
+1. Obtain problem user IP(s) from Datadog (see [Identifying problem users](https://github.com/ror-community/ror-developer-docs/wiki/Logging-&-monitoring#identify-problem-users))
+2. Log into Terraform.io https://app.terraform.io/app (see 1Password)
+3. Go to [ror-vpc workspace](https://app.terraform.io/app/ror/workspaces/ror-vpc)
+4. Click Variables on the left-hand menu
+5. Edit `blacklist_custom_msg_ips_prod` variable value to add problem IPs. Enclose each IP in quotes and add /32 to the end, ex `"XX.XXX.XX.XXX/32"`. Separate IPs with commas. Make sure to save the variable!
+6. Click the New Run button in the upper right
+7. In the Run name field enter `Update blacklist IPs`
+8. Click Start. Terraform will complete a "plan" phase, then an "apply" phase. If you see green check marks for both phases, you are good to go. If either phase fails, check the text you just added to `blacklist_custom_msg_ips_prod` - most likely issue is missing commas, missing /32, missing quotes or copy/pasted smart quotes. Update the variable and repeat steps 6-7.
+9. It will take 10-15 minutes for the block to take effect. After waiting 15min, check the IP(s) in the Datadog logs tab to verify that requests from those IPs are being blocked.
 
 ## Reverting/overwriting Elastic search index
 
