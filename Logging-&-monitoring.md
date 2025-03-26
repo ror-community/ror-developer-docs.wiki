@@ -23,7 +23,7 @@ When CPU alarms are triggered and/or users complain of latency, it's often an in
 5. Alternately the http.url filter to check which requests occurred frequently during that time period - are there any problematic requests that are generating errors or requests being sent many thousands of times? Filter the view based on http.
 6. With the view filted on http.url, use the Client IP filter to check which IPs are sending the problematic requests.
 7. After identifying problem IPs, use https://whatismyipaddress.com to check the source of the IP. In most cases, the source does not provide much information about who the application sending the requests belongs to, but if it does, try contacting the organization.
-8. If an organization can't be identified from the IPs or we get no response from the organization, block or apply additional rate limiting to the IPs via Terraform.
+8. If an organization can't be identified from the IPs or we get no response from the organization, block or apply additional rate limiting to the IPs via Terraform (see [Blocking Problem IPs](https://github.com/ror-community/ror-developer-docs/wiki/Troubleshooting#blocking-problem-users)).
 
 #### Investigate user-reported issue
 
