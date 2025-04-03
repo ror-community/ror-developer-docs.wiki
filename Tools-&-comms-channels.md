@@ -21,6 +21,6 @@ Most tools require individual accounts for each user. Contact tech lead to get a
 |------|---------|------------------------------|
 | [Google groups ror-tech](https://groups.google.com/u/1/a/ror.org/g/ror-tech)  | Tech-related announcements and discussion | Individual |
 | Slack ror-community.slack.com | Internal team communication, public channels for external announcements | Individual |
-| Gmail ror-bot@gmail.com | Tech alerts, login related emails for ror-bot accounts |  Shared |
+| Gmail ror-bot@ror.org | Tech alerts, login related emails for ror-bot accounts |  Shared |
 
 
