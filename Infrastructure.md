@@ -1,4 +1,4 @@
-![alt](url)## Infrastructure overview
+![alt](url)![alt](url)## Infrastructure overview
 ROR infrastructure is hosted in AWS. Services that ROR uses include:
 - [Fargate](https://aws.amazon.com/fargate) for hosting containerized apps (ror-api, generate-id, ror-reconciler) 
 - [EC2 Elastic load balancing](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html) for handling traffic to apps hosted in Fargate (ror-api, generate-id, ror-reconciler) 
@@ -11,6 +11,7 @@ ROR infrastructure is hosted in AWS. Services that ROR uses include:
 
 ## Infrastructure architecture
 ![ROR architecture diagram](https://github.com/ror-community/ror-developer-docs/blob/main/2023-11-01-ror-architecture.drawio.png)
+<img width="1170" height="681" alt="2025-09-18-ror-architecture drawio" src="https://github.com/user-attachments/assets/85b2d18c-41fa-4314-8b88-a23e21aefb06" />
 
 [Draw IO file](https://drive.google.com/file/d/1yiICCunzzyMq9ToFCm5hNKo0aWXtiDaW/view?usp=drive_link)
 
