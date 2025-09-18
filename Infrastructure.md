@@ -1,4 +1,4 @@
-## Infrastructure overview
+![alt](url)## Infrastructure overview
 ROR infrastructure is hosted in AWS. Services that ROR uses include:
 - [Fargate](https://aws.amazon.com/fargate) for hosting containerized apps (ror-api, generate-id, ror-reconciler) 
 - [EC2 Elastic load balancing](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html) for handling traffic to apps hosted in Fargate (ror-api, generate-id, ror-reconciler) 
@@ -7,6 +7,7 @@ ROR infrastructure is hosted in AWS. Services that ROR uses include:
 - [Lambda](https://aws.amazon.com/pm/lambda) functions for altering/redirecting some requests to ror-app and ror-site and for forwarding logs to Datadog
 - [S3](https://aws.amazon.com/s3) for hosting JS apps (ror-app, leo-forms) and static site (ror-site) and for storing ROR record JSON files as  part of the data deployment process
 - [Route53](https://aws.amazon.com/route53/) for DNS and some domain registration
+- [API Gateway](https://aws.amazon.com/apigateway/) for caching API requests
 
 ## Infrastructure architecture
 ![ROR architecture diagram](https://github.com/ror-community/ror-developer-docs/blob/main/2023-11-01-ror-architecture.drawio.png)
