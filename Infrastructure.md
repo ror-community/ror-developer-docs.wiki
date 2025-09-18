@@ -11,7 +11,6 @@ ROR infrastructure is hosted in AWS. Services that ROR uses include:
 
 ## Infrastructure architecture
 ![ROR architecture diagram](https://github.com/ror-community/ror-developer-docs/blob/main/2023-11-01-ror-architecture.drawio.png)
-<img width="1170" height="681" alt="2025-09-18-ror-architecture drawio" src="https://github.com/user-attachments/assets/85b2d18c-41fa-4314-8b88-a23e21aefb06" />
 
 [Draw IO file](https://drive.google.com/file/d/1yiICCunzzyMq9ToFCm5hNKo0aWXtiDaW/view?usp=drive_link)
 
